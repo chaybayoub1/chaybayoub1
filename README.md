@@ -6,9 +6,12 @@
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E76F00?logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
@@ -22,9 +25,10 @@
 
 | Domaine | Outils et notions |
 |---|---|
-| **DevOps** | Docker, Docker Compose, GitHub Actions, Git, scripts de déploiement pour Ubuntu et Nginx |
+| **Langages** | C, Java, Python, PHP, JavaScript, Kotlin, Dart, SQL |
+| **DevOps** | Git, GitHub (branches, pull requests, revue de code), Docker, Docker Compose, GitHub Actions, scripts de déploiement pour Ubuntu et Nginx |
 | **Systèmes** | Linux en ligne de commande, bases de Bash, Windows Server (Active Directory, DNS, DHCP, GPO), processus, threads POSIX en C, ordonnancement, synchronisation, gestion de la mémoire |
-| **Réseaux** | TCP/IP, IPv6, adressage et sous-réseaux, VLAN, trunk, routage statique, OSPF, NAT, Wireshark, GNS3, Packet Tracer |
+| **Réseaux** | Modèle OSI, TCP/IP, UDP, ARP, HTTP, DNS, DHCP, IPv6, adressage et sous-réseaux, VLAN, trunk, routage statique, OSPF, NAT, Wireshark, GNS3, Packet Tracer |
 | **Sécurité réseau** | Sécurisation de routeurs et commutateurs Cisco, accès SSH, ACL, DNSSEC, DoH et DoT |
 | **Développement web** | PHP, Laravel, JavaScript, React, Bootstrap, HTML, CSS |
 | **Développement mobile et logiciel** | Java (POO, collections, Stream, Swing, JDBC), Kotlin, Android, SQLite, Flutter, Firebase |

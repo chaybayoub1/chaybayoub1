@@ -4,7 +4,7 @@
 
 **Mon objectif : devenir expert DevSecOps**, en m'appuyant sur le développement, les réseaux et l'administration système.
 
-[Me contacter sur LinkedIn](https://www.linkedin.com/in/ayoub-chayb-annou)
+[![LinkedIn : Ayoub CHAYB ANNOU](https://img.shields.io/badge/LinkedIn-Ayoub_CHAYB_ANNOU-0A66C2)](https://www.linkedin.com/in/ayoub-chayb-annou)
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
@@ -56,7 +56,7 @@
 | **OncoPath AI** | Plateforme web d'analyse de lames histopathologiques, avec les modèles pré-entraînés HD-WSI. | React, FastAPI, PyTorch, Docker | Privé |
 | **SmarTasker** | Planificateur pour étudiants : tâches, examens, flashcards, Pomodoro. Projet d'équipe. | Laravel, React, Inertia, Tailwind CSS | Privé |
 | **AutoRent Maroc** | Site de location de voitures (fictif) en français, anglais et arabe. | React, Vite, Playwright | Privé |
-| **Estimation de mouvement** | Suivi du mouvement dans une vidéo par block matching. Projet en binôme. | Python, OpenCV | Privé |
+| **Estimation de mouvement** | Suivi d'un objet sur 60 images d'une vidéo par block matching (critère SAD), sans tracker prêt à l'emploi, avec détection du suivi perdu. Projet de vision par ordinateur en binôme. | Python, OpenCV, NumPy, Jupyter | Privé |
 | **Étude DNS** | Comparaison de DNS, DNSSEC, DoH et DoT : performances, sécurité et confidentialité. | Wireshark | Privé |
 | **Gestion de bibliothèque** | Application de bureau pour gérer les livres, les étudiants et les emprunts, avec statistiques. | Java, Swing, JDBC, MySQL | Privé |
 | **Gestion portuaire** | Modélisation UML d'une plateforme portuaire : cas d'utilisation et séquences, projet mené avec Scrum. | UML | Privé |

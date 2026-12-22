@@ -4,6 +4,8 @@
 
 **Mon objectif : devenir expert DevSecOps**, en m'appuyant sur le développement, les réseaux et l'administration système.
 
+[Me contacter sur LinkedIn](https://www.linkedin.com/in/ayoub-chayb-annou)
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
@@ -56,8 +58,17 @@
 | **AutoRent Maroc** | Site de location de voitures (fictif) en français, anglais et arabe. | React, Vite, Playwright | Privé |
 | **Estimation de mouvement** | Suivi du mouvement dans une vidéo par block matching. Projet en binôme. | Python, OpenCV | Privé |
 | **Étude DNS** | Comparaison de DNS, DNSSEC, DoH et DoT : performances, sécurité et confidentialité. | Wireshark | Privé |
+| **Gestion de bibliothèque** | Application de bureau pour gérer les livres, les étudiants et les emprunts, avec statistiques. | Java, Swing, JDBC, MySQL | Privé |
+| **Gestion portuaire** | Modélisation UML d'une plateforme portuaire : cas d'utilisation et séquences, projet mené avec Scrum. | UML | Privé |
 | **IT Helpdesk** | Gestion d'incidents informatiques en console, en programmation orientée objet. | Kotlin, Gradle | [Voir](https://github.com/chaybayoub1/IT-Helpdesk-Kotlin-console) |
 | **Laravel CRUD** | Gestion de produits avec authentification. | Laravel, MySQL | [Voir](https://github.com/chaybayoub1/laravel-crud-auth-system) |
 | **JavaScript en pratique** | 41 exercices corrigés, des bases du DOM aux générateurs. | JavaScript, HTML, CSS | [Voir](https://github.com/chaybayoub1/irisi-s3-javascript) |
 
 Les projets médicaux sont des prototypes universitaires, pas des outils de diagnostic.
+
+## Parcours
+
+- **Cycle ingénieur IRISI**, FST Marrakech, en cours
+- **DEUST MIPC** (mathématiques, informatique, physique, chimie), FST Marrakech, 2023 – 2025
+
+**Langues** : arabe (langue maternelle), français (courant), anglais (intermédiaire)

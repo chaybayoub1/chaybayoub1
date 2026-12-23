@@ -4,7 +4,7 @@
 
 **Mon objectif : devenir expert DevSecOps**, en m'appuyant sur le développement, les réseaux et l'administration système.
 
-[![LinkedIn : Ayoub CHAYB ANNOU](https://img.shields.io/badge/LinkedIn-Ayoub_CHAYB_ANNOU-0A66C2)](https://www.linkedin.com/in/ayoub-chayb-annou)
+[![LinkedIn : Ayoub CHAYB ANNOU](https://img.shields.io/badge/LinkedIn-Ayoub_CHAYB_ANNOU-0A66C2)](https://www.linkedin.com/in/ayoub-chayb-annou-a8077b392/)
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
